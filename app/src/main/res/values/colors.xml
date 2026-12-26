@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- warm, quiet palette: cocoa surfaces, cream text, amber from her eyes -->
+    <color name="bg">#FF171210</color>
+    <color name="card">#FF231B17</color>
+    <color name="card_edge">#FF3A2C24</color>
+    <color name="text">#FFF7EFE3</color>
+    <color name="text_dim">#FFC2AF9B</color>
+    <color name="accent">#FFE0A72E</color>
+    <color name="accent_text">#FF22190E</color>
+    <color name="ok">#FF9CC08A</color>
+    <color name="warn">#FFE08A72</color>
+    <color name="ic_launcher_background">#FFFAF4E8</color>
+</resources>

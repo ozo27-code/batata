@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- English copy. The Arabic copy lives in values-ar/strings.xml with the same keys,
+     so a different voice is a matter of swapping these two files. -->
+<resources>
+    <string name="app_name">Batata</string>
+    <string name="tagline">A small pixel cat that lives on your screen.</string>
+    <string name="preview_hint">Tap the cat to change her coat</string>
+
+    <string name="start_cat">Start the cat</string>
+    <string name="stop_cat">Stop the cat</string>
+
+    <string name="section_permissions">Permissions</string>
+    <string name="perm_overlay_title">Display over other apps</string>
+    <string name="perm_overlay_body">Required. Without it the cat cannot appear on top of anything.</string>
+    <string name="perm_battery_title">Battery: no restrictions</string>
+    <string name="perm_battery_body">Recommended. If the app is restricted, Android may close the cat after a while.</string>
+    <string name="perm_access_title">App reactions</string>
+    <string name="perm_access_body">Optional. Lets the cat notice which app is open and when the screen scrolls. It reads the app name and scroll events only, never what is on the screen.</string>
+    <string name="open_settings">Open settings</string>
+
+    <string name="status_on">On</string>
+    <string name="status_required">Needed</string>
+    <string name="status_recommended">Recommended</string>
+    <string name="status_optional">Off</string>
+
+    <string name="section_settings">Settings</string>
+    <string name="meow_label">Meow when tapped</string>
+    <string name="meow_hint">Stays quiet in silent and vibrate mode.</string>
+    <string name="skin_label">Coat</string>
+    <string name="skin_orange">Orange</string>
+    <string name="skin_white">White</string>
+    <string name="skin_calico">Calico</string>
+    <string name="skin_black">Black</string>
+    <string name="language_label">Language</string>
+    <string name="lang_system">Phone</string>
+    <string name="lang_english">English</string>
+    <string name="lang_arabic">العربية</string>
+
+    <string name="version">Version %1$s</string>
+
+    <string name="notif_title">Batata is running</string>
+    <string name="notif_text">The cat is on your screen. Tap to open settings.</string>
+    <string name="notif_stop">Stop</string>
+    <string name="notif_open">Open app</string>
+    <string name="notif_start">Start</string>
+    <string name="notif_stopped_title">Batata is stopped</string>
+    <string name="notif_stopped_text">The cat is off your screen. Tap to open Batata and start her again.</string>
+
+    <string name="battery_hint_title">She keeps disappearing?</string>
+    <string name="battery_hint_body">Samsung and Xiaomi close background apps on their own. Set Batata to Unrestricted in battery settings, or Android will take her off the screen.</string>
+
+    <string name="toast_need_overlay">The cat needs \"Display over other apps\" first. Opening settings.</string>
+    <string name="toast_started">The cat is on your screen.</string>
+    <string name="toast_failed">Could not start the cat: %1$s</string>
+    <string name="toast_no_settings">No settings screen found on this device.</string>
+
+    <string name="accessibility_description">Optional. Lets the cat notice which app is open (a game, a social app, a music player) and when the screen scrolls, so she can react to it. The service reads the app name and scroll events only. It never reads text, images or anything else on the screen.</string>
+</resources>

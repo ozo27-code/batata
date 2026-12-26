@@ -1,0 +1,23 @@
+# build output
+.gradle/
+build/
+app/build/
+out/
+*.apk
+*.aab
+
+# local machine files
+local.properties
+*.iml
+.idea/
+.DS_Store
+Thumbs.db
+
+# signing material, never committed
+*.keystore
+*.jks
+keystore.properties
+
+# python
+__pycache__/
+*.pyc

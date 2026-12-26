@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- النسخة العربية. نفس المفاتيح بالظبط اللي في values/strings.xml. -->
+<resources>
+    <string name="app_name">بطاطا</string>
+    <string name="tagline">قطة بكسل صغيرة تعيش على الشاشة.</string>
+    <string name="preview_hint">المس القطة لتغيير لونها</string>
+
+    <string name="start_cat">شغّل القطة</string>
+    <string name="stop_cat">وقّف القطة</string>
+
+    <string name="section_permissions">الأذونات</string>
+    <string name="perm_overlay_title">الظهور فوق التطبيقات</string>
+    <string name="perm_overlay_body">مطلوب. من دونه القطة لا تظهر فوق أي تطبيق.</string>
+    <string name="perm_battery_title">البطارية: بدون قيود</string>
+    <string name="perm_battery_body">مستحسن. لو كان التطبيق مقيّدًا، قد يوقف أندرويد القطة بعد فترة.</string>
+    <string name="perm_access_title">التفاعل مع التطبيقات</string>
+    <string name="perm_access_body">اختياري. يجعل القطة تعرف التطبيق المفتوح ومتى يتم التمرير على الشاشة. تقرأ اسم التطبيق وحركة التمرير فقط، ولا ترى ما على الشاشة.</string>
+    <string name="open_settings">افتح الإعدادات</string>
+
+    <string name="status_on">مفعّل</string>
+    <string name="status_required">مطلوب</string>
+    <string name="status_recommended">مستحسن</string>
+    <string name="status_optional">مقفول</string>
+
+    <string name="section_settings">الإعدادات</string>
+    <string name="meow_label">صوت المياو عند اللمس</string>
+    <string name="meow_hint">يبقى صامتًا في الوضع الصامت والاهتزاز.</string>
+    <string name="skin_label">لون القطة</string>
+    <string name="skin_orange">برتقالي</string>
+    <string name="skin_white">بيضاء</string>
+    <string name="skin_calico">كاليكو</string>
+    <string name="skin_black">سوداء</string>
+    <string name="language_label">اللغة</string>
+    <string name="lang_system">لغة الجهاز</string>
+    <string name="lang_english">English</string>
+    <string name="lang_arabic">العربية</string>
+
+    <string name="version">الإصدار %1$s</string>
+
+    <string name="notif_title">بطاطا تعمل</string>
+    <string name="notif_text">القطة على الشاشة. اضغط لفتح الإعدادات.</string>
+    <string name="notif_stop">إيقاف</string>
+    <string name="notif_open">افتح التطبيق</string>
+    <string name="notif_start">شغّلها</string>
+    <string name="notif_stopped_title">بطاطا واقفة</string>
+    <string name="notif_stopped_text">القطة مش على الشاشة. اضغط عشان تفتح بطاطا وتشغّلها تاني.</string>
+
+    <string name="battery_hint_title">بتختفي كتير؟</string>
+    <string name="battery_hint_body">سامسونج وشاومي بيقفلوا التطبيقات اللي في الخلفية لوحدهم. خلّي بطاطا غير مقيّدة من إعدادات البطارية، وإلا أندرويد هينزّلها من الشاشة.</string>
+
+    <string name="toast_need_overlay">القطة تحتاج إذن \"الظهور فوق التطبيقات\" أولًا. جارٍ فتح الإعدادات.</string>
+    <string name="toast_started">القطة على الشاشة.</string>
+    <string name="toast_failed">تعذّر تشغيل القطة: %1$s</string>
+    <string name="toast_no_settings">لا توجد شاشة إعدادات مناسبة على هذا الجهاز.</string>
+
+    <string name="accessibility_description">اختياري. يجعل القطة تعرف التطبيق المفتوح (لعبة، تطبيق تواصل، مشغل موسيقى) ومتى يتم التمرير، لتتفاعل معه. الخدمة تقرأ اسم التطبيق وحركة التمرير فقط، ولا تقرأ أي نصوص أو صور أو أي شيء آخر على الشاشة.</string>
+</resources>
